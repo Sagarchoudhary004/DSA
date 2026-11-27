@@ -18,6 +18,11 @@ function createList(){
     return first
 
 }
+
+
+//print a list
+
+
 function printList(head) {
    let current = head;
    
@@ -26,7 +31,38 @@ function printList(head) {
     current = current.next
    }
 }
+
+// find a value in the list 
+
+function searchList(head, target){
+    let current = head;
+   while (current !== null) {
+        if (current.data === target) {
+            console.log (current.data);
+            
+        }
+
+        current = current.next;
+    } 
+}
+
+
+//find the length of the list 
+
+function findLength(head){
+    let current = head;
+    let length = 0
+    while(current != null){
+        length++
+        current= current.next
+    }
+   console.log("length:", length)
+    
+}
+
 const head = createList()
 printList(head)
+searchList(head,20)
+findLength(head)
 
 
