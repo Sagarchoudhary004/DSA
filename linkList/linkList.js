@@ -18,4 +18,15 @@ function createList(){
     return first
 
 }
+function printList(head) {
+   let current = head;
+   
+   while(current != null){
+    console.log(current.data);
+    current = current.next
+   }
+}
+const head = createList()
+printList(head)
+
 
